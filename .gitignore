@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Node / Vite / React
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# macOS / Editor
+.DS_Store
+.vscode/
+.env

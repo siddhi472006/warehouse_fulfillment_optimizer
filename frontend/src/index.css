@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    @apply h-full w-full overflow-hidden bg-wh-bg text-slate-100;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-wh-bg; }
+  ::-webkit-scrollbar-thumb { @apply bg-wh-border rounded; }
+}
+
+@layer components {
+  .panel {
+    @apply bg-wh-panel border border-wh-border rounded-xl overflow-hidden;
+  }
+  .panel-header {
+    @apply px-4 py-2 border-b border-wh-border text-xs font-semibold tracking-widest
+           uppercase text-slate-400 flex items-center gap-2;
+  }
+  .metric-card {
+    @apply bg-wh-bg rounded-lg p-3 border border-wh-border;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full font-semibold;
+  }
+  .badge-green  { @apply bg-green-900/60 text-green-300 border border-green-700; }
+  .badge-yellow { @apply bg-yellow-900/60 text-yellow-300 border border-yellow-700; }
+  .badge-red    { @apply bg-red-900/60 text-red-300 border border-red-700; }
+  .badge-blue   { @apply bg-blue-900/60 text-blue-300 border border-blue-700; }
+  .btn {
+    @apply px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-primary { @apply btn bg-wh-accent text-slate-900 hover:bg-sky-300; }
+  .btn-ghost   { @apply btn bg-wh-border text-slate-200 hover:bg-slate-600; }
+  .vcr-btn     { @apply w-8 h-8 rounded-lg bg-wh-border hover:bg-slate-600 flex items-center justify-center transition-colors text-sm; }
+
+  input[type="range"] {
+    @apply appearance-none w-full h-1.5 rounded-full bg-wh-border outline-none;
+    accent-color: #38bdf8;
+  }
+
+  select {
+    @apply bg-wh-bg border border-wh-border rounded-lg px-3 py-2 text-sm text-slate-200
+           focus:outline-none focus:ring-1 focus:ring-wh-accent w-full;
+  }
+}
